@@ -5,7 +5,8 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
-    "dist"
+    "dist",
+    "README.md"
   ],
   "exports": {
     ".": {
@@ -18,7 +19,8 @@
   },
   "scripts": {
     "build": "tsc -b",
-    "test": "vitest run"
+    "test": "vitest run",
+    "prepack": "node ../../scripts/sync-package-readmes.mjs"
   },
   "description": "Server-side invoice storage and on-chain verification helpers for VIZ-402.",
   "author": "Denis Skripnik <deniska299@gmail.com>",

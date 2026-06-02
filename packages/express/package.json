@@ -5,7 +5,8 @@
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
-    "dist"
+    "dist",
+    "README.md"
   ],
   "exports": {
     ".": {
@@ -22,7 +23,8 @@
   },
   "scripts": {
     "build": "tsc -b",
-    "test": "vitest run"
+    "test": "vitest run",
+    "prepack": "node ../../scripts/sync-package-readmes.mjs"
   },
   "description": "Express middleware for VIZ-402 protected routes.",
   "author": "Denis Skripnik <deniska299@gmail.com>",

@@ -11,7 +11,8 @@
     "test": "vitest run",
     "typecheck": "tsc -b packages/*",
     "build": "tsc -b packages/*",
-    "live:get-api": "node examples/live-get-api/server.mjs"
+    "live:get-api": "node examples/live-get-api/server.mjs",
+    "sync:package-readmes": "node scripts/sync-package-readmes.mjs"
   },
   "devDependencies": {
     "@types/express": "^5.0.3",
