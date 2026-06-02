@@ -12,7 +12,7 @@ The project is intentionally small and decentralized:
 
 ## Status
 
-Developer preview: `0.1.0`.
+Developer preview: `0.1.1`.
 
 The core payment flow has been tested against a live VIZ transaction. The API and protocol may still change while the draft matures.
 
