@@ -1,0 +1,47 @@
+{
+  "name": "@viz402/client",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "dependencies": {
+    "@viz402/core": "0.1.0"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "test": "vitest run"
+  },
+  "description": "Client-side fetch and viz-js-lib broadcast helpers for VIZ-402.",
+  "author": "Denis Skripnik <deniska299@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/web3blind/viz402.git"
+  },
+  "homepage": "https://github.com/web3blind/viz402#readme",
+  "bugs": {
+    "url": "https://github.com/web3blind/viz402/issues"
+  },
+  "keywords": [
+    "viz",
+    "viz402",
+    "x402",
+    "http-402",
+    "fixed-award",
+    "blockchain",
+    "payments",
+    "client"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

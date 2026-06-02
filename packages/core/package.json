@@ -1,0 +1,44 @@
+{
+  "name": "@viz402/core",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "test": "vitest run"
+  },
+  "description": "Core invoice, header, and operation validation helpers for VIZ-402.",
+  "author": "Denis Skripnik <deniska299@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/web3blind/viz402.git"
+  },
+  "homepage": "https://github.com/web3blind/viz402#readme",
+  "bugs": {
+    "url": "https://github.com/web3blind/viz402/issues"
+  },
+  "keywords": [
+    "viz",
+    "viz402",
+    "x402",
+    "http-402",
+    "fixed-award",
+    "blockchain",
+    "payments",
+    "core"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
